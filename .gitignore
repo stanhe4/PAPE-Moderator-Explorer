@@ -1,0 +1,14 @@
+# Local credentials, dependencies, test outputs and operating-system files
+.DS_Store
+.env
+.env.*
+*token*
+*credential*
+node_modules/
+.browser-cache/
+local-test/
+test-results/
+playwright-report/
+__pycache__/
+*.pyc
+*.log

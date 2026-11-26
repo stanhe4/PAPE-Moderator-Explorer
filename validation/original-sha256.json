@@ -1,0 +1,10 @@
+{
+  "source_archive": "PAPE_Moderator_Explorer_Website.zip",
+  "archive_sha256": "ab43321c02da25050b86ba20ce74f60a8f054acbce070491e3e164c82627c69c",
+  "files": {
+    "index.html": "edc764c23f6a06e90856393cb8470b9ed3a4f412b3db38736d091cc4d8a00185",
+    "subgroup.csv": "4f1b0b747ac437b9ed831dfffc367466f3fd545250dfe67716a65d5750d2a8e6",
+    "omnibus.csv": "1f66578eb1847371609186c9b97786f0172163f4d447353238a4b0256f5b3f2e",
+    "pairwise.csv": "90d54f6833e72518298607e92c600638fde53a721b2dcefc1194e9a3ef8ffc65"
+  }
+}

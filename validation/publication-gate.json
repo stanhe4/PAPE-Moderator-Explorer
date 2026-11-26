@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "method": "Mocked preflight/auth failures; no real GitHub mutations",
+  "cases": [
+    {
+      "arguments": [],
+      "interactive": false,
+      "status": "PASS",
+      "public_mutations": 0
+    },
+    {
+      "arguments": [
+        "--publish"
+      ],
+      "interactive": false,
+      "status": "PASS",
+      "public_mutations": 0
+    },
+    {
+      "arguments": [
+        "--publish",
+        "--confirm-repository",
+        "stanhe4/PAPE-Moderator-Explorer"
+      ],
+      "interactive": false,
+      "status": "PASS",
+      "public_mutations": 0
+    },
+    {
+      "arguments": [
+        "--publish",
+        "--confirm-repository",
+        "stanhe4/PAPE-Moderator-Explorer"
+      ],
+      "interactive": true,
+      "status": "PASS",
+      "public_mutations": 0
+    }
+  ]
+}

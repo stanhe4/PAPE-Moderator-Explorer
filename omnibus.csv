@@ -1,0 +1,65 @@
+﻿Framework,Source,Moderator,Groups,Studies (m),F (HTZ),df numerator,df denominator,p (HTZ)
+Baseline / Slope,Table S20,Training status,4,12,0.884,3.00,1.923,0.5730
+Baseline / Slope,Table S20,Strength level,3,12,1.035,2.00,3.625,0.4409
+Baseline / Slope,Table S20,Previous contrast-training experience,2,12,12.592,1.00,5.628,0.0135
+Baseline / Slope,Table S20,Familiarization,2,12,0.646,1.00,1.378,0.5366
+Baseline / Slope,Table S20,General warm-up (GW-E1),3,12,0.597,2.00,1.330,0.6532
+Baseline / Slope,Table S20,General warm-up (GW-E2),3,12,10.811,2.00,2.687,0.0519
+Baseline / Slope,Table S20,General warm-up (GW-E3),2,12,0.867,1.00,1.726,0.4632
+Baseline / Slope,Table S20,General warm-up (GW-E4),2,12,2.200,1.00,1.522,0.3117
+Baseline / Slope,Table S20,Rest-1,3,12,1.073,2.00,3.384,0.4357
+Baseline / Slope,Table S20,Rest-2,4,12,20.402,3.00,1.358,0.1005
+Baseline / Slope,Table S20,Rest-3,2,12,1.111,1.00,7.799,0.3235
+Baseline / Slope,Table S20,Rest-4,4,12,58379.391,3.00,0.805,0.0087
+Baseline / Slope,Table S20,CA type,4,12,4.480,3.00,1.496,0.2433
+Baseline / Slope,Table S20,CA intensity,3,12,1.073,2.00,1.986,0.4831
+Baseline / Slope,Table S20,Body region,2,12,0.801,1.00,1.449,0.4945
+Baseline / Slope,Table S20,Outcome type,2,12,0.441,1.00,1.865,0.5791
+Baseline / Final-set,Table S21,Training status,4,12,0.885,3.00,2.196,0.5619
+Baseline / Final-set,Table S21,Strength level,3,12,0.493,2.00,4.754,0.6387
+Baseline / Final-set,Table S21,Previous contrast-training experience,2,12,0.185,1.00,1.221,0.7308
+Baseline / Final-set,Table S21,Familiarization,2,12,0.060,1.00,1.404,0.8379
+Baseline / Final-set,Table S21,General warm-up (GW-E1),3,12,0.035,2.00,1.133,0.9665
+Baseline / Final-set,Table S21,General warm-up (GW-E2),3,12,0.109,2.00,2.074,0.9019
+Baseline / Final-set,Table S21,General warm-up (GW-E3),2,12,0.009,1.00,1.461,0.9342
+Baseline / Final-set,Table S21,General warm-up (GW-E4),2,12,1.502,1.00,1.456,0.3823
+Baseline / Final-set,Table S21,Rest-1,3,12,0.466,2.00,3.992,0.6579
+Baseline / Final-set,Table S21,Rest-2,4,12,0.248,3.00,1.807,0.8588
+Baseline / Final-set,Table S21,Rest-3,2,12,1.003,1.00,8.981,0.3429
+Baseline / Final-set,Table S21,Rest-4,4,12,10.323,3.00,0.822,0.2724
+Baseline / Final-set,Table S21,CA type,4,12,6.804,3.00,1.005,0.2718
+Baseline / Final-set,Table S21,CA intensity,3,12,1.616,2.00,1.631,0.4103
+Baseline / Final-set,Table S21,Body region,2,12,0.450,1.00,1.402,0.5956
+Baseline / Final-set,Table S21,Outcome type,2,12,2.669,1.00,1.194,0.3188
+CON / Slope,Table S22,Sex,3,9,5.473,2.00,0.772,0.3500
+CON / Slope,Table S22,Training status,4,9,2.192,3.00,0.422,0.6173
+CON / Slope,Table S22,Strength level,3,9,0.392,2.00,2.285,0.7138
+CON / Slope,Table S22,Previous contrast-training experience,2,9,37.514,1.00,1.586,0.0434
+CON / Slope,Table S22,General warm-up (GW-E1),3,9,11.299,2.00,1.504,0.1241
+CON / Slope,Table S22,General warm-up (GW-E2),3,9,5.828,2.00,1.580,0.1865
+CON / Slope,Table S22,General warm-up (GW-E3),2,9,0.974,1.00,1.301,0.4718
+CON / Slope,Table S22,General warm-up (GW-E4),2,9,0.072,1.00,3.116,0.8056
+CON / Slope,Table S22,Rest-1,3,9,1.213,2.00,1.399,0.4948
+CON / Slope,Table S22,Rest-2,3,9,10.697,2.00,0.709,0.2954
+CON / Slope,Table S22,Rest-3,4,9,39.080,3.00,0.155,0.6262
+CON / Slope,Table S22,Rest-4,3,9,5.780,2.00,1.943,0.1521
+CON / Slope,Table S22,CA type,3,9,0.040,2.00,0.629,0.9631
+CON / Slope,Table S22,CA intensity,2,9,3.941,1.00,1.363,0.2415
+CON / Slope,Table S22,Body region,2,9,0.896,1.00,2.369,0.4302
+CON / Slope,Table S22,Outcome type,3,9,8.509,2.00,0.770,0.2985
+CON / Final-set,Table S23,Sex,3,9,24.171,2.00,1.587,0.0648
+CON / Final-set,Table S23,Training status,4,9,1.177,3.00,0.999,0.5754
+CON / Final-set,Table S23,Strength level,3,9,0.843,2.00,2.246,0.5332
+CON / Final-set,Table S23,Previous contrast-training experience,2,9,2.973,1.00,6.987,0.1284
+CON / Final-set,Table S23,General warm-up (GW-E1),3,9,0.539,2.00,2.254,0.6437
+CON / Final-set,Table S23,General warm-up (GW-E2),3,9,3.791,2.00,3.496,0.1332
+CON / Final-set,Table S23,General warm-up (GW-E3),2,9,0.821,1.00,1.644,0.4779
+CON / Final-set,Table S23,General warm-up (GW-E4),2,9,2.554,1.00,6.618,0.1565
+CON / Final-set,Table S23,Rest-1,3,9,1.647,2.00,1.357,0.4335
+CON / Final-set,Table S23,Rest-2,3,9,0.065,2.00,1.571,0.9396
+CON / Final-set,Table S23,Rest-3,4,9,0.000,3.00,-0.220,NA
+CON / Final-set,Table S23,Rest-4,3,9,0.912,2.00,1.937,0.5259
+CON / Final-set,Table S23,CA type,3,9,0.386,2.00,1.327,0.7377
+CON / Final-set,Table S23,CA intensity,2,9,5.183,1.00,1.015,0.2605
+CON / Final-set,Table S23,Body region,2,9,0.016,1.00,1.298,0.9152
+CON / Final-set,Table S23,Outcome type,3,9,3.664,2.00,1.756,0.2362

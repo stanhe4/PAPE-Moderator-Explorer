@@ -1,0 +1,57 @@
+{
+  "sha256": {
+    "index.html": "edc764c23f6a06e90856393cb8470b9ed3a4f412b3db38736d091cc4d8a00185",
+    "subgroup.csv": "4f1b0b747ac437b9ed831dfffc367466f3fd545250dfe67716a65d5750d2a8e6",
+    "omnibus.csv": "1f66578eb1847371609186c9b97786f0172163f4d447353238a4b0256f5b3f2e",
+    "pairwise.csv": "90d54f6833e72518298607e92c600638fde53a721b2dcefc1194e9a3ef8ffc65"
+  },
+  "analyses": {
+    "Subgroup": {
+      "records": 180,
+      "per_frame": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "NA_cells": 20,
+      "significant_displayed_p": 28,
+      "exact_string_and_order_match": true,
+      "duplicate_rows": 0,
+      "duplicate_keys": 0
+    },
+    "Omnibus": {
+      "records": 64,
+      "per_frame": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "NA_cells": 1,
+      "significant_displayed_p": 3,
+      "exact_string_and_order_match": true,
+      "duplicate_rows": 0,
+      "duplicate_keys": 0
+    },
+    "Pairwise": {
+      "records": 180,
+      "per_frame": [
+        46,
+        46,
+        44,
+        44
+      ],
+      "NA_cells": 0,
+      "significant_displayed_p": 10,
+      "exact_string_and_order_match": true,
+      "duplicate_rows": 0,
+      "duplicate_keys": 0
+    }
+  },
+  "resources": [],
+  "total_records": 424,
+  "original_bytes_unchanged": true,
+  "summary_cards_match": true,
+  "status": "PASS"
+}
